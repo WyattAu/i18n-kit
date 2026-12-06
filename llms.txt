@@ -1,0 +1,14 @@
+# i18n-kit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [i18n-kit](https://docs.rs/i18n-kit): v?, 
+
+## Docs
+
+- [i18n-kit site](https://i18n-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/i18n-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
