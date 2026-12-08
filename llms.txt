@@ -1,10 +1,10 @@
 # i18n-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Runtime i18n for Rust: BCP 47 locales, flat catalogs with dot-notation keys, fallback chains, interpolation, simple pluralization. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [i18n-kit](https://docs.rs/i18n-kit): v?, 
+- [i18n-kit](https://docs.rs/i18n-kit): v0.1.4, Runtime i18n for Rust: BCP 47 locales, flat catalogs with dot-notation keys, fallback chains, interpolation, simple pluralization
 
 ## Docs
 
